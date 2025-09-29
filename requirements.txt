@@ -1,0 +1,4 @@
+telethon==1.28.5
+requests==2.31.0
+googletrans==4.0.0-rc.1
+python-dotenv==1.0.0
